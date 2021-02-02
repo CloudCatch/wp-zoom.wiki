@@ -14,3 +14,10 @@ Plugin is currently pending submission to the WordPress public repository. Until
 
 ## Using the plugin
 WooCommerce products now support the ability to associate webinars to them. When webinar(s) are attached to a product, depending on the type of webinar (one-time, recurring), the date and time will display on the frontend when viewing a product. If a recurring webinar, user will be able to select which date and time they would like to attend and register for. After a user adds the product to cart and completes checkout, they will automatically be added as a registrant for the webinar
+
+## Uninstallation
+1. Navigate in WordPress dashboard to `Plugins > Zoom for WordPress > Deactivate`
+2. Login to Zoom.us and navigate to the Zoom App Marketplace
+3. Click Manage > Installed Apps or search for **Zoom for WordPress**
+4. Click the **Zoom for WordPress** app
+5. Click **Uninstall**
